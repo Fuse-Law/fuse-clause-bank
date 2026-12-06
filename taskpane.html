@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fuse Clause Bank</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <script src="lib/msal-browser.min.js"></script>
+  <script src="lib/mammoth.browser.min.js"></script>
+  <script src="config.js"></script>
+  <link rel="stylesheet" href="taskpane.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="assets/icon-32.png" alt="" width="20" height="20" />
+      <span>Clause Bank</span>
+    </div>
+    <button id="refreshBtn" class="icon-btn" title="Reload clauses from SharePoint" aria-label="Reload clauses">&#x21bb;</button>
+  </header>
+
+  <div id="demoBanner" class="banner" hidden>
+    Demo mode: sample clauses only. Add your Entra details to config.js to connect to SharePoint.
+  </div>
+
+  <section class="controls">
+    <input id="search" type="search" placeholder="Search clauses" autocomplete="off" aria-label="Search clauses" />
+    <div class="row">
+      <select id="category" aria-label="Category">
+        <option value="">All categories</option>
+      </select>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-view="all" role="tab">All</button>
+      <button class="tab" data-view="fav" role="tab">Favourites</button>
+      <button class="tab" data-view="recent" role="tab">Recent</button>
+    </div>
+  </section>
+
+  <div id="status" class="status" role="status"></div>
+  <ul id="list" class="list"></ul>
+
+  <!-- Fill-in panel shown after insert when the clause has [placeholders] -->
+  <div id="fillPanel" class="fill" hidden>
+    <div class="fill-head">
+      <strong>Fill in blanks</strong>
+      <span class="muted">Leave a box empty to keep the bracketed text.</span>
+    </div>
+    <form id="fillForm"></form>
+    <div class="fill-actions">
+      <button id="fillApply" class="btn primary" type="button">Apply</button>
+      <button id="fillSkip" class="btn" type="button">Skip</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="demo-clauses.js"></script>
+  <script src="taskpane.js"></script>
+</body>
+</html>
