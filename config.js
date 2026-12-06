@@ -4,8 +4,8 @@
 
 window.CLAUSE_BANK_CONFIG = {
   // Entra > App registrations > Fuse Clause Bank > Overview
-  clientId: "PASTE-APPLICATION-CLIENT-ID-HERE",
-  tenantId: "PASTE-DIRECTORY-TENANT-ID-HERE",
+  clientId: "8ee540cf-c0b9-4e08-9f3b-c208b80d9411",
+  tenantId: "f048f51c-df9e-4d7e-b5c4-beb06f904151",
 
   // The SharePoint site that holds the clause library.
   // The Clause Bank sits on the root site (https://fuselaw.sharepoint.com/Clause%20Bank),
