@@ -11,7 +11,7 @@ window.CLAUSE_BANK_CONFIG = {
   // The Clause Bank sits on the root site (https://fuselaw.sharepoint.com/Clause%20Bank),
   // so sitePath is "/". For a library on a subsite it would be e.g. "/sites/Precedents".
   siteHostname: "fuselaw.sharepoint.com",
-  sitePath: "/",
+  sitePath: "/sites/Precedents",
 
   // The document library name exactly as it shows in SharePoint.
   libraryName: "Clause Bank",
